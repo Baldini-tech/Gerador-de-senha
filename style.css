@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1d2b64, #f8cdda);
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+}
+
+.password-box {
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+#password {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 8px 0 0 8px;
+  border: 1px solid #ccc;
+}
+
+#copy {
+  border: none;
+  background: #1d2b64;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#copy:hover {
+  background: #273c75;
+}
+
+#generate {
+  width: 100%;
+  margin-top: 1rem;
+  background: #6a11cb;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#generate:hover {
+  background: #2575fc;
+}
+
+.strength {
+  margin-top: 1rem;
+  font-weight: bold;
+}
